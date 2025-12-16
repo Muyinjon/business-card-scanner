@@ -1,0 +1,10 @@
+streamlit
+easyocr
+pandas
+opencv-python-headless
+numpy<2.0
+streamlit-image-coordinates
+streamlit-drawable-canvas
+pillow
+streamlit-keyup
+phonenumbers
